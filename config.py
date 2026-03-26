@@ -1,0 +1,4 @@
+DATA_FILE = "links.json"
+CACHE_FILE = "cache.json"
+NEWS_WINDOW_HOURS = 24
+TRANSCRIPT_DURATION = 15
